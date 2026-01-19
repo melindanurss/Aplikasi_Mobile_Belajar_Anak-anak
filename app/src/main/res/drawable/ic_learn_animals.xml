@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp"
+    android:height="60dp"
+    android:viewportWidth="60"
+    android:viewportHeight="60"
+    android:tint="@color/primary_blue">
+
+    <!-- Book -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M15,10 L45,10 L45,50 L15,50 Z" />
+
+    <!-- Book pages -->
+    <path
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="2"
+        android:pathData="M20,15 L40,15" />
+    <path
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="2"
+        android:pathData="M20,25 L40,25" />
+    <path
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="2"
+        android:pathData="M20,35 L40,35" />
+
+    <!-- Animal head -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M30,45 a6,6 0 1,1 0,0.1 z" />
+
+</vector>

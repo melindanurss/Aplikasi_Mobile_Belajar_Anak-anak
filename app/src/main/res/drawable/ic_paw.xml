@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32"
+    android:tint="@color/primary_light">
+
+    <!-- Main paw -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M16,4 C20,4 24,8 24,12 C24,16 20,20 16,20 C12,20 8,16 8,12 C8,8 12,4 16,4 Z" />
+
+    <!-- Paw pads -->
+    <group>
+        <path
+            android:fillColor="@android:color/white"
+            android:pathData="M12,10 a2,2 0 1,1 0,0.1 z" />
+        <path
+            android:fillColor="@android:color/white"
+            android:pathData="M20,10 a2,2 0 1,1 0,0.1 z" />
+        <path
+            android:fillColor="@android:color/white"
+            android:pathData="M16,14 a2,2 0 1,1 0,0.1 z" />
+    </group>
+
+</vector>

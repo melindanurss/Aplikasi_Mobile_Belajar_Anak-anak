@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp"
+    android:height="60dp"
+    android:viewportWidth="60"
+    android:viewportHeight="60"
+    android:tint="@color/primary_blue">
+
+    <!-- Head -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M30,25 a15,15 0 1,1 0,0.1 z" />
+
+    <!-- Body -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M20,40 L40,40 L35,55 L25,55 Z" />
+
+    <!-- Smile -->
+    <path
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="2"
+        android:pathData="M23,25 Q30,30 37,25" />
+
+</vector>

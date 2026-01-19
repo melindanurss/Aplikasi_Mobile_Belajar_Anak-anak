@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120"
+    android:tint="@color/primary_blue">
+
+    <!-- Lion Face - Simple and cute -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M60,20 A40,40 0 1,1 20,60 A40,40 0 1,1 60,20 Z" />
+
+    <!-- Ears -->
+    <group>
+        <path
+            android:fillColor="@android:color/white"
+            android:pathData="M40,40 a8,8 0 1,1 0,0.1 z" />
+        <path
+            android:fillColor="@android:color/white"
+            android:pathData="M80,40 a8,8 0 1,1 0,0.1 z" />
+    </group>
+
+    <!-- Eyes -->
+    <group>
+        <path
+            android:fillColor="@android:color/white"
+            android:pathData="M45,55 a4,4 0 1,1 0,0.1 z" />
+        <path
+            android:fillColor="@android:color/white"
+            android:pathData="M75,55 a4,4 0 1,1 0,0.1 z" />
+    </group>
+
+    <!-- Smile -->
+    <path
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="3"
+        android:pathData="M45,75 Q60,85 75,75" />
+
+</vector>

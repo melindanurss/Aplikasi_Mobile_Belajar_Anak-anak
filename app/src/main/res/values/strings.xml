@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Learn Animal Names</string>
+
+    <!-- Profile Strings -->
+    <string name="profile_title">My Profile</string>
+    <string name="profile_name">Melinda Nur Sahira</string>
+    <string name="profile_nim">NIM: 22533661</string>
+    <string name="profile_email">Email: melinda@student.umpo.ac.id</string>
+    <string name="profile_program">Program: Informatics Engineering</string>
+    <string name="profile_university">University: Muhammadiyah Ponorogo</string>
+    <string name="profile_email_button">Email Me</string>
+    <string name="profile_share_button">Share</string>
+    <string name="profile_back_button">← Back to Home</string>
+    <string name="profile_footer">Mobile Programming Final Project</string>
+    <string name="profile_developer">Melinda Nur Sahira | NIM: 22533661</string>
+
+    <!-- Animal Arrays (keep existing) -->
+    <string-array name="animal_names">
+        <item>Butterfly</item>
+        <item>Zebra</item>
+        <item>Dog</item>
+        <item>Scorpion</item>
+        <item>Giraffe</item>
+        <item>Frog</item>
+        <item>Snake</item>
+        <item>Turtle</item>
+        <item>Elephant</item>
+        <item>Tiger</item>
+        <item>Cat</item>
+        <item>Sheep</item>
+        <item>Lion</item>
+        <item>Monkey</item>
+        <item>Ladybug</item>
+        <item>Grasshopper</item>
+        <item>Rabbit</item>
+        <item>Horse</item>
+    </string-array>
+
+    <string-array name="animal_names_id">
+        <item>Kupu-kupu</item>
+        <item>Zebra</item>
+        <item>Anjing</item>
+        <item>Kalajengking</item>
+        <item>Jerapah</item>
+        <item>Katak</item>
+        <item>Ular</item>
+        <item>Kura-kura</item>
+        <item>Gajah</item>
+        <item>Harimau</item>
+        <item>Kucing</item>
+        <item>Domba</item>
+        <item>Singa</item>
+        <item>Monyet</item>
+        <item>Kepik</item>
+        <item>Belalang</item>
+        <item>Kelinci</item>
+        <item>Kuda</item>
+    </string-array>
+</resources>
